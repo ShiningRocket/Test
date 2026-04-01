@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-multipart
+openai
+pypdf
+pdfplumber
+python-docx
+openpyxl
+pandas
